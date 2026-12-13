@@ -1,0 +1,468 @@
+
+!DOCTYPE html>
+<html><
+<head>
+    <title>My First Website</title>
+
+    <style>
+        body {
+    background-image: url("https://picsum.photos/1200/800");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+    text-align: center;
+        }
+
+        h1 {
+          
+          <div id="clock"></div>
+<div id="date">DATE TEST</div>
+    color: darkgreen;
+    font-size: 35px;
+        }
+
+        p {
+            color: #444444;
+            font-size: 18px;
+        }
+button {
+    background-color: darkgreen;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+      img {
+    width: 300px;
+    height: 200px;
+    border-radius: 15px;
+    border: 4px solid darkgreen;
+      }
+      nav {
+    background-color: darkgreen;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+      .card {
+    background-color: rgba(255, 255, 255, 0.9);
+    width: 80%;
+    max-width: 400px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      }
+      button:hover {
+    background-color: orange;
+    color: black;
+    transform: scale(1.05);
+      }
+      footer {
+    background-color: darkgreen;
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+      }
+      @media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .card {
+        width: 85%;
+    }
+      }
+      form {
+    background-color: rgba(255, 255, 255, 0.9);
+    width: 80%;
+    max-width: 400px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+input, textarea {
+    width: 90%;
+    padding: 10px;
+    margin-top: 8px;
+    border: 1px solid gray;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+textarea {
+    height: 100px;
+}
+      form button {
+    background-color: darkgreen;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: orange;
+    color: black;
+}
+      .gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px;
+}
+
+.gallery img {
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+}
+      
+
+body.dark-mode {
+    background-image: none !important;
+    background-color: #30252B !important;
+    color: #F5E6E8 !important;
+}
+
+body.dark-mode .card,
+body.dark-mode form {
+    background-color: #49343D !important;
+    color: #F5E6E8 !important;
+}
+
+body.dark-mode p,
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode label {
+    color: #F5E6E8 !important;
+}
+
+body.dark-mode #clock,
+body.dark-mode #date,
+body.dark-mode #ageResult {
+    color: #E6A0AD !important;
+}
+      #clock {
+    font-size: 30px;
+    font-weight: bold;
+    color: #B76E79;
+    margin: 15px;
+    padding: 15px;
+    background-color: white;
+    border-radius: 12px;
+    display: inline-block;
+    box-shadow: 0 3px 10px gray;
+}
+
+#date {
+    font-size: 18px;
+    color: #B76E79;
+    font-weight: bold;
+    margin: 10px;
+    padding: 8px;
+    letter-spacing: 1px;
+}
+      #dob {
+    padding: 10px;
+    margin: 15px;
+    border: 2px solid lightgreen;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+#ageResult {
+    font-size: 20px;
+    font-weight: bold;
+    color: #B76E79;
+    margin: 15px;
+}
+      /* Back to Top and Dark Mode buttons */
+#backToTop,
+#darkModeBtn {
+    background-color: lightgreen;
+    color: darkgreen;
+}
+
+#backToTop:hover,
+#darkModeBtn:hover {
+    background-color: #90EE90;
+    color: darkgreen;
+}
+      
+      footer {
+    background-color: lightgreen !important;
+    color: darkgreen !important;
+}
+
+footer p {
+    color: darkgreen !important;
+}
+      .about-card {
+    background-color: rgba(255, 255, 255, 0.92);
+    width: 80%;
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    border: 2px solid #B76E79;
+}
+
+.about-card h2 {
+    color: #B76E79;
+}
+
+.about-card h3 {
+    color: darkgreen;
+}
+
+.about-card p {
+    color: #444444;
+    line-height: 1.7;
+}
+
+.about-card img {
+    border-radius: 50%;
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border: 4px solid #B76E79;
+}
+    </style>
+</head>
+
+<body>
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+    <h1 id="home">Welcome to My World!</h1>
+<h2 id="greeting">Welcome!</h2>
+<div id="clock"></div>
+
+<div id="date"></div>
+
+<p>Hello! I am learning web development.</p>
+  <h2>Age Calculator</h2>
+
+<div class="card">
+    <label for="dob">Enter Your Date of Birth:</label>
+
+    <input type="date" id="dob">
+
+    <button onclick="calculateAge()">Calculate Age</button>
+
+    <p id="ageResult"></p>
+  <p id="totalMonths"></p>
+<p id="totalDays"></p>
+<p id="nextBirthday"></p>
+</div>
+<button onclick="showMessage()">Click Me!</button>
+  <button onclick="window.open('https://www.google.com', '_blank')">
+    Visit Google
+  </button>
+<div class="card">
+  <h2>My Gallery</h2>
+
+<div class="gallery">
+    <img src="https://picsum.photos/id/10/300/200" alt="Forest">
+    <img src="https://picsum.photos/id/11/300/200" alt="Nature">
+    <img src="https://picsum.photos/id/12/300/200" alt="Landscape">
+</div>
+    <div class="about-card">
+    <h2 id="about">About Me 🌸</h2>
+
+    <img src="https://picsum.photos/300/200" alt="Beautiful nature">
+
+    <p>
+        Hello! Welcome to my little corner of the internet.
+        I am a curious and passionate learner who loves
+        mathematics, technology and exploring new things.
+    </p>
+
+    <p>
+        I believe every day is an opportunity to learn
+        something new and become a better version of myself.
+    </p>
+
+    <h3>My Motto</h3>
+    <p>Dream big, stay curious and never stop learning!</p>
+    </div>
+</div>
+<script>
+    function showMessage() {
+        alert("Welcome to my website!");
+    }
+  function showFormMessage(event) {
+    event.preventDefault();
+    alert("Thank you! Your message has been received.");
+  }
+  function goToTop() {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+  }
+  function toggleDarkMode() {
+    document.body.classList.toggle("dark-mode");
+
+    if (document.body.classList.contains("dark-mode")) {
+        localStorage.setItem("theme", "dark");
+    } else {
+        localStorage.setItem("theme", "light");
+    }
+  }
+  window.onload = function() {
+    let savedTheme = localStorage.getItem("theme");
+
+    if (savedTheme === "dark") {
+        document.body.classList.add("dark-mode");
+    }
+};
+function updateClock() {
+    let now = new Date();
+
+    document.getElementById("clock").innerHTML =
+        now.toLocaleTimeString();
+
+    document.getElementById("date").innerHTML =
+        now.toDateString();
+}
+function updateGreeting() {
+    let hour = new Date().getHours();
+
+    let message = "";
+
+    if (hour < 12) {
+        message = "Good Morning!";
+    } else if (hour < 17) {
+        message = "Good Afternoon!";
+    } else if (hour < 21) {
+        message = "Good Evening!";
+    } else {
+        message = "Good Night!";
+    }
+
+    document.getElementById("greeting").innerHTML = message;
+}
+
+updateGreeting();
+setInterval(updateClock, 1000);
+updateClock();
+  function calculateAge() {
+    let dob = document.getElementById("dob").value;
+
+    if (dob === "") {
+        alert("Please enter your date of birth!");
+        return;
+    }
+
+    let birthDate = new Date(dob + "T00:00:00");
+    let today = new Date();
+    today.setHours(0, 0, 0, 0);
+
+    if (birthDate > today) {
+        alert("Please enter a valid date!");
+        return;
+    }
+
+    let years = today.getFullYear() - birthDate.getFullYear();
+    let months = today.getMonth() - birthDate.getMonth();
+    let days = today.getDate() - birthDate.getDate();
+
+    if (days < 0) {
+        months--;
+        let previousMonth = new Date(
+            today.getFullYear(), today.getMonth(), 0
+        ).getDate();
+        days += previousMonth;
+    }
+
+    if (months < 0) {
+        years--;
+        months += 12;
+    }
+
+    document.getElementById("ageResult").innerHTML =
+        "Your Age: " + years + " years, " +
+        months + " months, " + days + " days.";
+
+    let totalMonths = years * 12 + months;
+
+    document.getElementById("totalMonths").innerHTML =
+        "Total Months: " + totalMonths;
+
+    let totalDays = Math.floor(
+        (today - birthDate) / (1000 * 60 * 60 * 24)
+    );
+
+    document.getElementById("totalDays").innerHTML =
+        "Total Days: " + totalDays;
+
+    let nextBirthday = new Date(
+        today.getFullYear(),
+        birthDate.getMonth(),
+        birthDate.getDate()
+    );
+
+    if (nextBirthday <= today) {
+        nextBirthday.setFullYear(today.getFullYear() + 1);
+    }
+
+    let daysLeft = Math.ceil(
+        (nextBirthday - today) / (1000 * 60 * 60 * 24)
+    );
+
+    document.getElementById("nextBirthday").innerHTML =
+        "Days Until Next Birthday: " + daysLeft;
+  }
+</script>
+  <h2 id="contact">Contact Me</h2>
+<p>Thank you for visiting my website!</p>
+  <form onsubmit="showFormMessage(event)">
+    <label>Your Name:</label>
+    <input type="text" placeholder="Enter your name">
+
+    <br><br>
+
+    <label>Your Email:</label>
+    <input type="email" placeholder="Enter your email">
+
+    <br><br>
+
+    <label>Your Message:</label>
+    <textarea placeholder="Write your message"></textarea>
+
+    <br><br>
+
+    <button type="submit">Submit</button>
+  </>
+  <footer>
+    <p>© 2026 My First Website</p>
+    <p>Created with HTML, CSS and JavaScript.</p>
+  </footer>
+    <button onclick="goToTop()">Back to Top ↑</button>
+    <button onclick="toggleDarkMode()">🌙 Dark Mode</button>
+</body>
+</html>
